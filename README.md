@@ -2,7 +2,6 @@
 
 Hệ thống hỏi đáp pháp luật giao thông đường bộ Việt Nam sử dụng kiến trúc **Agentic RAG (LangGraph)** kết hợp **Hybrid Search (Qdrant + BM25 + Cross-Encoder Rerank)**, **mở rộng tham chiếu chéo 1-hop**, và mô hình **Qwen2.5-3B-Instruct** được fine-tune bằng **Unsloth (QLoRA 4-bit)** để trả lời chính xác, có trích dẫn căn cứ pháp lý và từ chối khi thiếu dữ liệu.
 
-<img width="1400" height="489" alt="Architecture Overview" src="https://github.com/user-attachments/assets/7d9e75eb-eee3-4402-b884-0a045abed10d" />
 
 ---
 
