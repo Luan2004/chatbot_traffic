@@ -54,13 +54,3 @@ flowchart LR
 | **Avg Faithfulness (LLM-as-a-Judge)** | `4.2 / 5` |
 | **Avg Relevancy (LLM-as-a-Judge)** | `4.2 / 5` |
 | **Avg Latency** | `5.39s` |
-
----
-
-## 🚀 Demo
-
-- **Kaggle Notebook:** [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/nguynvlun/chatbotlaw?scriptVersionId=377621601)
-- **Demo trên Hugging Face Spaces:** https://huggingface.co/spaces/VuLuan/Chatbot_Traffic
-- Hoặc chạy trực tiếp [`demochatbot.ipynb`](./demochatbot.ipynb) trên Kaggle (GPU T4 / T4 x2) bằng cách gắn Output của notebook `nguynvlun/chatbotlaw` để mở giao diện **Gradio** kèm **XAI Inspector**.
-
-<img width="1904" height="876" alt="Gradio Demo UI" src="https://github.com/user-attachments/assets/b0f9eb5a-7e8f-4e4c-b463-e9951c4d1754" />
